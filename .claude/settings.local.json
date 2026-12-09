@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(pip install:*)",
+      "Bash(py -3.11 --version)",
+      "Bash(py --list)",
+      "Bash(python -m pip install -e \".[dev]\" -q)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -m pytest tests/ -x -q)",
+      "Bash(python -m pytest tests/ -v --tb=no -q)",
+      "Bash(pip --version)",
+      "Bash(python -m pip install -e \".[dev]\")",
+      "Bash(python -c 'print\\(\"a\"*65\\)')",
+      "Bash(python validate_email.py \"hello@gmail.com\" \"bad@\" \"user.name+tag@example.co.uk\" \"missing@dot\" \"@nodomain.com\" \"toolonglocal$\\(python -c 'print\\(\"a\"*65\\)'\\)@example.com\")",
+      "Bash(python validate_email.py \"arnav.patil@cyware.com\" \"arnav@cyware.com\")",
+      "Bash(python validate_email.py --smtp \"arnav.patil@cyware.com\" \"arnav@cyware.com\")",
+      "Bash(python *)",
+      "Bash(py *)",
+      "Bash(Start-Sleep -Seconds 3)",
+      "Bash(Get-Content \"C:\\\\Users\\\\hp\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\E--github-proj-Storage-Engine-Storage-Engine\\\\54afa358-8473-4f7d-8e1f-519e9ce35e5c\\\\tasks\\\\btbtph5js.output\" -Tail 10)",
+      "Bash(curl *)"
+    ]
+  }
+}

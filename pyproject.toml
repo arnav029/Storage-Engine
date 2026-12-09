@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pylsm"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "dnspython>=2.4",
+    "sortedcontainers>=2.4",
+    "msgpack>=1.0",
+    "bitarray>=2.8",
+    "fastapi>=0.110",
+    "uvicorn[standard]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "httpx>=0.27",
+    "tabulate>=0.9",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pylsm*"]
